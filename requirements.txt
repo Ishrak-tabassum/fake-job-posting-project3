@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+sentence-transformers
+transformers
+datasets
+flaml[automl]
+mlflow
+joblib
+scipy
+matplotlib
+seaborn
